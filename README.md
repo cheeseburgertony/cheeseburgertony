@@ -70,36 +70,36 @@ https://github-readme-stats-rouge-pi.vercel.app/api?username=cheeseburgertony&hi
 
 
 <div align="center">
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:html5.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:css3.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:javascript.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:typescript.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:nodejs.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:vuejs.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:react.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:webpack.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:vitejs.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:rollup.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/html5.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/css3.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/javascript.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/typescript.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/nodejs.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/vuejs.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/react.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/webpack.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/vitejs.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/rollup.svg"></code>
 </div>
 
 <div style="margin: 2px;"/>
 
 <div align="center">
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:sass.svg" alt="sass"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/skill-icons:less-dark.svg" alt="less"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:express.svg" alt="express"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/logos:koa.svg" alt="koa"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:storybook.svg" alt="storybook"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:markdown.svg" alt="markdown"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:git.svg" alt="git"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon:vscode.svg" alt="vscode"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/skill-icons:github-dark.svg"></code>
-  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/skill-icons:vercel-dark.svg" alt="vercel"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/sass.svg" alt="sass"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/skill-icons/less-dark.svg" alt="less"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/express.svg" alt="express"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/logos/koa.svg" alt="koa"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/storybook.svg" alt="storybook"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/markdown.svg" alt="markdown"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/git.svg" alt="git"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/devicon/vscode.svg" alt="vscode"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/skill-icons/github-dark.svg"></code>
+  <code style="display:inline-block;"><img width="40" src="https://api.iconify.design/skill-icons/vercel-dark.svg" alt="vercel"></code>
 </div>
 
 <!--
-  <code><img height="40" src="https://api.iconify.design/devicon:nuxtjs.svg" alt="nuxt"></code>&nbsp;
-  <code><img height="40" src="https://api.iconify.design/devicon:nextjs.svg" alt="next"></code>&nbsp;
+  <code><img height="40" src="https://api.iconify.design/devicon/nuxtjs.svg" alt="nuxt"></code>&nbsp;
+  <code><img height="40" src="https://api.iconify.design/devicon/nextjs.svg" alt="next"></code>&nbsp;
 -->
 
 ###
